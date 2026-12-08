@@ -1,0 +1,258 @@
+{
+ "atualizado": "2026-12-08",
+ "regras_para_quem_atualiza": "Leia MODELOS.md antes de mudar. So troque se o novo for claramente melhor E couber no mesmo tipo de PC. Na duvida, mantenha.",
+ "valores_aceitos": {
+  "imagem_familias": [
+   "qwen2512",
+   "zturbo"
+  ],
+  "transcricao_modelos": [
+   "tiny",
+   "base",
+   "small",
+   "medium",
+   "large-v1",
+   "large-v2",
+   "large-v3",
+   "large-v3-turbo",
+   "turbo",
+   "distil-large-v3"
+  ],
+  "transcricao_modelos_mac": [
+   "small",
+   "medium",
+   "large-v3",
+   "large-v3-turbo"
+  ]
+ },
+ "funcoes": {
+  "texto": {
+   "estudio": {
+    "id": "gpt-oss:20b",
+    "gb": 13,
+    "min_ram_gb": 16,
+    "min_vram_gb": 16,
+    "porque": "o melhor para PCs fortes"
+   },
+   "alta": {
+    "id": "qwen3:8b",
+    "gb": 5.2,
+    "min_ram_gb": 16,
+    "min_vram_gb": 8,
+    "porque": "rápido e bom em português"
+   },
+   "intermediaria": {
+    "id": "qwen3:4b",
+    "gb": 2.6,
+    "min_ram_gb": 8,
+    "min_vram_gb": 0,
+    "porque": "leve, roda em quase qualquer PC"
+   },
+   "estudio_amd": {
+    "id": "gpt-oss:20b",
+    "gb": 13,
+    "min_ram_gb": 16,
+    "min_vram_gb": 16,
+    "porque": "o melhor para PCs fortes"
+   },
+   "alta_amd": {
+    "id": "qwen3:8b",
+    "gb": 5.2,
+    "min_ram_gb": 16,
+    "min_vram_gb": 8,
+    "porque": "rápido e bom em português"
+   },
+   "intermediaria_amd": {
+    "id": "qwen3:4b",
+    "gb": 2.6,
+    "min_ram_gb": 8,
+    "min_vram_gb": 0,
+    "porque": "leve, roda em quase qualquer PC"
+   },
+   "mac_estudio": {
+    "id": "gpt-oss:20b",
+    "gb": 13,
+    "min_ram_gb": 16,
+    "min_vram_gb": 16,
+    "porque": "o melhor para PCs fortes"
+   },
+   "mac_alta": {
+    "id": "qwen3:8b",
+    "gb": 5.2,
+    "min_ram_gb": 16,
+    "min_vram_gb": 8,
+    "porque": "rápido e bom em português"
+   },
+   "mac_intermediaria": {
+    "id": "qwen3:4b",
+    "gb": 2.6,
+    "min_ram_gb": 8,
+    "min_vram_gb": 0,
+    "porque": "leve, roda em quase qualquer PC"
+   },
+   "mac_leve": {
+    "id": "qwen3:4b",
+    "gb": 2.6,
+    "min_ram_gb": 8,
+    "min_vram_gb": 0,
+    "porque": "leve, roda em quase qualquer PC"
+   },
+   "leve": {
+    "id": "qwen3:4b",
+    "gb": 2.6,
+    "min_ram_gb": 8,
+    "min_vram_gb": 0,
+    "porque": "leve, roda em quase qualquer PC"
+   }
+  },
+  "transcricao": {
+   "estudio": {
+    "scan_model": "large-v3-turbo",
+    "caption_model": "large-v3",
+    "gb": 3.2,
+    "min_ram_gb": 8,
+    "min_vram_gb": 0,
+    "porque": "o que a sua versão já usa"
+   },
+   "alta": {
+    "scan_model": "large-v3-turbo",
+    "caption_model": "large-v3",
+    "gb": 3.2,
+    "min_ram_gb": 8,
+    "min_vram_gb": 0,
+    "porque": "o que a sua versão já usa"
+   },
+   "intermediaria": {
+    "scan_model": "large-v3-turbo",
+    "caption_model": "large-v3-turbo",
+    "gb": 1.6,
+    "min_ram_gb": 8,
+    "min_vram_gb": 0,
+    "porque": "o que a sua versão já usa"
+   },
+   "estudio_amd": {
+    "scan_model": "large-v3-turbo",
+    "caption_model": "large-v3",
+    "gb": 3.2,
+    "min_ram_gb": 8,
+    "min_vram_gb": 0,
+    "porque": "o que a sua versão já usa"
+   },
+   "alta_amd": {
+    "scan_model": "large-v3-turbo",
+    "caption_model": "large-v3",
+    "gb": 3.2,
+    "min_ram_gb": 8,
+    "min_vram_gb": 0,
+    "porque": "o que a sua versão já usa"
+   },
+   "intermediaria_amd": {
+    "scan_model": "large-v3-turbo",
+    "caption_model": "large-v3-turbo",
+    "gb": 1.6,
+    "min_ram_gb": 8,
+    "min_vram_gb": 0,
+    "porque": "o que a sua versão já usa"
+   },
+   "mac_estudio": {
+    "scan_model": "large-v3-turbo",
+    "caption_model": "large-v3",
+    "gb": 3.2,
+    "min_ram_gb": 8,
+    "min_vram_gb": 0,
+    "porque": "o que a sua versão já usa"
+   },
+   "mac_alta": {
+    "scan_model": "large-v3-turbo",
+    "caption_model": "large-v3",
+    "gb": 3.2,
+    "min_ram_gb": 8,
+    "min_vram_gb": 0,
+    "porque": "o que a sua versão já usa"
+   },
+   "mac_intermediaria": {
+    "scan_model": "large-v3-turbo",
+    "caption_model": "large-v3-turbo",
+    "gb": 1.6,
+    "min_ram_gb": 8,
+    "min_vram_gb": 0,
+    "porque": "o que a sua versão já usa"
+   },
+   "mac_leve": {
+    "scan_model": "small",
+    "caption_model": "small",
+    "gb": 0.5,
+    "min_ram_gb": 8,
+    "min_vram_gb": 0,
+    "porque": "o que a sua versão já usa"
+   },
+   "leve": {
+    "scan_model": "small",
+    "caption_model": "small",
+    "gb": 0.5,
+    "min_ram_gb": 8,
+    "min_vram_gb": 0,
+    "porque": "o que a sua versão já usa"
+   }
+  },
+  "imagem": {
+   "estudio": {
+    "familias": [
+     "qwen2512",
+     "zturbo"
+    ],
+    "gb": 55,
+    "min_ram_gb": 32,
+    "min_vram_gb": 16,
+    "porque": "o que a sua versão já usa"
+   },
+   "alta": {
+    "familias": [
+     "zturbo"
+    ],
+    "gb": 21,
+    "min_ram_gb": 16,
+    "min_vram_gb": 12,
+    "porque": "o que a sua versão já usa"
+   },
+   "estudio_amd": {
+    "familias": [
+     "qwen2512",
+     "zturbo"
+    ],
+    "gb": 55,
+    "min_ram_gb": 32,
+    "min_vram_gb": 16,
+    "porque": "o que a sua versão já usa"
+   },
+   "alta_amd": {
+    "familias": [
+     "zturbo"
+    ],
+    "gb": 21,
+    "min_ram_gb": 16,
+    "min_vram_gb": 12,
+    "porque": "o que a sua versão já usa"
+   },
+   "mac_estudio": {
+    "familias": [
+     "qwen2512",
+     "zturbo"
+    ],
+    "gb": 55,
+    "min_ram_gb": 32,
+    "min_vram_gb": 16,
+    "porque": "o que a sua versão já usa"
+   },
+   "mac_alta": {
+    "familias": [
+     "zturbo"
+    ],
+    "gb": 21,
+    "min_ram_gb": 16,
+    "min_vram_gb": 12,
+    "porque": "o que a sua versão já usa"
+   }
+  }
+ }
+}
